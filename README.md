@@ -23,6 +23,9 @@ Perhitungan dilakukan secara **serial** dan **paralel** menggunakan **multiproce
    * Tabel 20 kata paling sering muncul
    * Ringkasan waktu eksekusi
 
+## Output
+![alt text](image.png)
+
 ## Catatan
 
 * Program menggunakan pembacaan **chunk file 5 MB** agar efisien untuk file besar.
